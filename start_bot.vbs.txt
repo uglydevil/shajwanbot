@@ -1,0 +1,4 @@
+CreateObject('WScript.Shelli).Run
+"cmd /c cd /d C:\Users\Laptop
+Duhok\Desktop|shajwanbot && pythonw
+bot. pyồại 0, False
